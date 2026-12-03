@@ -1,0 +1,23 @@
+# 本机运行时配置（含密钥），绝不入库
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 运行时数据与媒体
+data/
+media/
+
+# 前端
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# 系统
+.DS_Store

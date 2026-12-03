@@ -1,0 +1,23 @@
+# 自动评论的目标账号（每行一个）
+#
+# 格式: username [每日上限]
+#   - username 不带 @
+#   - 每日上限默认取 ENGAGE_MAX_PER_TARGET_PER_DAY（默认 1），写 0 可临时停用该账号
+#   - 只回复该账号 90 分钟内的原创帖（ENGAGE_TARGET_WINDOW_MINUTES 可调）
+#   - 提到自己的帖子始终优先处理，不受此文件限制
+#
+# 选号建议：真实兴趣领域、愿意持续对话的账号；不要堆大号互刷。
+# 删行即停用；全部删掉则只回复提及。
+
+dotey 1
+dingyi 1
+liyue_ai 1
+shangdu2005 1
+CrazyKaomei 1
+judeguox 1
+0F6688Eth 1
+9J996 1
+mehwishkiran07 1
+aipgh6 1
+nanyuan0412 1
+xiaoxiaodong 1

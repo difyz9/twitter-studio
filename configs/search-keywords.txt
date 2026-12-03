@@ -1,0 +1,22 @@
+# X 采集搜索词（一行一个；# 开头为注释）
+# 围绕二次元 / AI 插画，优先找创作过程、可复用技巧、工具对比和原创作品
+# 避免 anime art、AIart 这类过宽标签；保持短而具体，减少低信息量结果
+
+# 创作过程与角色设计
+AI anime character design process
+anime original character AI illustration
+AIイラスト オリジナルキャラ
+AIイラスト メイキング 工程
+
+# 可复用技巧与工作流
+AI illustration prompt breakdown anime
+anime illustration composition lighting tutorial
+ComfyUI anime illustration workflow
+AI illustration inpainting workflow
+AIイラスト プロンプト 解説
+AIイラスト 加筆 修正
+AI绘画 二次元 工作流
+AI插画 提示词 拆解
+
+# 工具与模型评测
+AI art model comparison anime

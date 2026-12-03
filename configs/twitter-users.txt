@@ -1,0 +1,20 @@
+# Twitter 用户监控列表（任务链 0: monitor-users.py）
+# 格式: username [limit]  （limit 默认 10，可选）
+ai2chiuo 5
+liyue_ai 5
+EH5PG6BEK1GCj7i 5
+AI5165852426935 5
+AliceLavli 5
+ujun83grb 5
+motoayanoko_mae 5
+# 画师账号（2026-08-17 验证可拉取+有图）
+EtheringtonBros 5
+pom_vouov 5
+ArtNailum 5
+wlop 5
+megumi_art 5
+# AI 视频账号（2026-08-17 添加，发布视频帖）
+AIVideoHub_ 5
+# 新增账号（2026-08-19 添加）
+suzuka_ai_0530 5
+keshiAIart 5
